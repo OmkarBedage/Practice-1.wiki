@@ -1,2 +1,3 @@
-Heading 1# 
-B Division exploration 
+# heading 1
+## heading 2
+### heading 3
